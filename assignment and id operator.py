@@ -1,0 +1,21 @@
+import ctypes
+a=5
+b=20
+print(id(a), id(b))
+print (ctypes.cast(id(a),ctypes.py_object).value)#returns the value of an id
+
+print(a is b)
+#SHIFT OPERATOR RIGHT & LEFT SHIFT
+'''LEFT SHIFT "<<"WILL SHIFT THE BINARY DIGIT OF THE  BY 'N' DIGITS TOWARDS THE LEFT AND ADD N NO OF ZEROES 
+TOWARDS THE LEFT AND RIGHT SHIFT ">>" WILL SHIFT THE NUMBERS TOWARDS RIGHT AND  DELETE THE BITS TOWARDS THE RIGHT 
+AND ADD ZEROES FROM THE LEFT '''
+c=a<<2
+print(id(a))
+print(id(c))
+print(a)
+print(c)
+#<,>,== ETC ARE COMPARISON OPERATOR
+#BITWISE OPERATOR CONVERT INTO BINARY BITS AND DO THE OPERATION
+#BITWISE AND-->&
+#BITWISE OR --> |
+#BITWISE NOT--> ~
